@@ -1,0 +1,47 @@
+{
+  "name": "@sequenzy/langchain",
+  "version": "1.0.0",
+  "description": "Official LangChain.js and LangGraph toolset for Sequenzy email marketing and transactional email",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sequenzy",
+    "langchain",
+    "langgraph",
+    "ai-agents",
+    "email-marketing",
+    "transactional-email"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sequenzy/sequenzy-langchain.git"
+  },
+  "homepage": "https://docs.sequenzy.com",
+  "peerDependencies": {
+    "@langchain/core": ">=0.3.0",
+    "zod": ">=3.23.0"
+  },
+  "devDependencies": {
+    "@langchain/core": "^0.3.0",
+    "typescript": "^5.8.0",
+    "zod": "^3.24.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test"
+  }
+}
