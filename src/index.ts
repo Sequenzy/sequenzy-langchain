@@ -1,4 +1,4 @@
-import { tool } from "@langchain/core/tools";
+import { tool, type StructuredToolInterface } from "@langchain/core/tools";
 import { z } from "zod";
 import { SequenzyApiError, SequenzyClient, type SequenzyClientOptions } from "./client.js";
 
@@ -89,7 +89,7 @@ export function createSequenzyLangChainTools(options: SequenzyLangChainOptions) 
     }
   );
 
-  const tools = [getSubscriber, addSubscriber, triggerEvent, addTag, removeTag, listLists];
+  const tools: StructuredToolInterface[] = [getSubscriber, addSubscriber, triggerEvent, addTag, removeTag, listLists];
 
   if (options.allowSend) {
     const sendEmail = tool(

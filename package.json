@@ -1,6 +1,6 @@
 {
   "name": "@sequenzy/langchain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official LangChain.js and LangGraph toolset for Sequenzy email marketing and transactional email",
   "license": "MIT",
   "type": "module",
